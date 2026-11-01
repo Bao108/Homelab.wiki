@@ -39,3 +39,41 @@ show interfaces
 ---
 
 ## LAN (Local Area Network)
+
+```text
+eth1 = LAN
+```
+
+This command assigns eth1 (LAN) a static IP address (network address and CIDR notation)
+
+```text
+set interfaces ethernet eth0 address x.x.x.x/  
+```
+
+A description helps identify the purpose; it's always good to document.
+
+```text
+set interfaces ethernet eth1 description LAN1
+```
+
+Always make sure to save changes
+
+```text
+commit
+save
+exit
+```
+
+Verify changes
+
+```text
+show interfaces
+```
+
+---
+
+## NAT (Network Address Translation)
+
+This will allow  my host to obtain internet access
+
+<img width="656" height="290" alt="image" src="https://github.com/user-attachments/assets/f5403eff-0302-4143-8687-8ba6d00f79ec" />
