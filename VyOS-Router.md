@@ -27,6 +27,13 @@ commit
 save
 exit
 ```
+
+Verify changes
+
+```text
+show interfaces
+```
+
 <img width="728" height="363" alt="image" src="https://github.com/user-attachments/assets/29a1a0c9-dec0-4c1c-9028-6989e070dfee" />
 
 ---
