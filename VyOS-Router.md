@@ -74,6 +74,6 @@ show interfaces
 
 ## NAT (Network Address Translation)
 
-This will allow  my host to obtain internet access
+This will allow  my host to receive network and internet access
 
 <img width="656" height="290" alt="image" src="https://github.com/user-attachments/assets/f5403eff-0302-4143-8687-8ba6d00f79ec" />
